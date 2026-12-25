@@ -16,7 +16,11 @@ SET PULL_UP_TO_DATE=0
 
 :: --- REPOSITORY NAMES ------------------------------------------
 SET REPOS[0]=01_masterRepo
-SET REPOS[1]=18_NLP_DuplicateQuestionPair
+SET REPOS[1]=21-Trading-App
+SET REPOS[2]=23_MS_DS_AI_EU_Global
+SET REPOS[3]=28-Edu-Assess-AI-v1
+SET REPOS[4]=29-Edu-Assess-AI-v2
+SET REPOS[5]=30-Petal
 :: ----------------------------------------------------------------
 
 :: Count repos

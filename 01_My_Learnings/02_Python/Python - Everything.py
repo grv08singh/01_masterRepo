@@ -10523,6 +10523,23 @@ save in local file as it causes push conflict
 
 
 #######################################################
+#### Ultimate way to resolve conflict
+#######################################################
+-delete the .git folder from repository
+-open terminal and follow:
+
+cd /path/to/your/existing-directory
+git init
+git branch -M main
+git remote add origin <Repo HTTPS Link>
+git fetch origin
+git reset --mixed origin/main
+git branch --set-upstream-to=origin/main main
+git status
+
+
+
+#######################################################
 #### Replace the local repo with remote one (in case of conflict)
 #######################################################
 git fetch --all
