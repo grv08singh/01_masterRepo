@@ -1,3 +1,0 @@
-conda create -n rapids_env -c rapidsai -c conda-forge \
-    cudf=26.06 cuml=26.06 python=3.11 'cuda-version>=12.2,<=12.9' \
-    jupyterlab 'pytorch=*=*cuda*' tensorflow
