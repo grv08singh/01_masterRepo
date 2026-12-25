@@ -1,3 +1,21 @@
+https://maps.google.com/maps?q=28.62739372253418%2C77.28298950195312&z=17&hl=en
+
+28.62739372253418,77.28298950195312
+
+
+
+color palette [#008e8e, #37b0b0, #74cccc, #b0e0e0, #a8dede]
+
+
+UAN Old:
+1001-5173-6764
+100151736764
+
+UAN New:
+1024-3023-7078
+102430237078
+
+
 # AWS : 
 # Root User
 # 
@@ -256,7 +274,7 @@ model = ChatOpenAI(model='gpt-4', temperature=1.5, max_completion_tokens=10)    
             
 repo_id = any one of the above
 llm = HuggingFaceEndpoint(
-            repo_id=repo_id,
+            model=repo_id,
             task="text-generation", # Required for ChatHuggingFace mapping
             max_new_tokens=512,
             temperature=0.7,
@@ -10224,10 +10242,9 @@ sys.getsizeof(a)                                                    #memory size
 #### Kaggle API
 ###############################################################################################################
 API Token
-    KGAT_67df385ef61e5bd0599b1a558295c50a
 
 To use this token, set the KAGGLE_API_TOKEN environment variable:
-    export KAGGLE_API_TOKEN=KGAT_67df385ef61e5bd0599b1a558295c50a
+    export KAGGLE_API_TOKEN=
 
 After setting KAGGLE_API_TOKEN, you can use the client as follows:
     kaggle competitions list
@@ -10499,6 +10516,13 @@ git push origin main
 
 
 #######################################################
+#### Revert commit with SECRET KEY causing push error
+#######################################################
+save in local file as it causes push conflict
+
+
+
+#######################################################
 #### Replace the local repo with remote one (in case of conflict)
 #######################################################
 git fetch --all
@@ -10698,6 +10722,27 @@ chmod +x setup_wsl_ml.sh
 eval "$(~/miniconda3/bin/conda shell.bash hook)"
 conda activate base_cpu
 
+
+
+
+###############################################################################################################
+#### Python Environment - Windows (Using uv) - Clean python - Fast installations
+###############################################################################################################
+pip install uv                                      #install uv
+uv init <project_dir_name>                          #initialize project directory with basic structure
+cd <project_dir_name>                               #goto project directory
+uv python list                                      #list of python versions available for download
+uv venv <env_label> --python <python_version>                #create virtual env
+<env_label>\Script\activate                         #activate virtual env
+deactivate                                          #deactivate virtual env
+uv pip install langchain                            #install langchain at lightening fast speed
+
+
+
+pip install uvicorn
+uv venv .venv --python 3.13
+.venv\Script\activate
+uv pip install -r requirements.txt
 
 
 
