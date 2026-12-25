@@ -2,7 +2,7 @@ https://maps.google.com/maps?q=28.62739372253418%2C77.28298950195312&z=17&hl=en
 
 28.62739372253418,77.28298950195312
 
-
+dr.psingh@euglobal.edu.eu - MS DS prog head - for assignment
 
 color palette [#008e8e, #37b0b0, #74cccc, #b0e0e0, #a8dede]
 
