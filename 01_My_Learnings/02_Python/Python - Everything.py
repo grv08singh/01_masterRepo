@@ -15,6 +15,7 @@ UAN New:
 1024-3023-7078
 102430237078
 
+MS - EU Global Enrollment Number MSDTU07261700
 
 # AWS : 
 # Root User
